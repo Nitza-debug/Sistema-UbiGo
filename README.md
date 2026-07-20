@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="logo.png" alt="UbiGO Logo" width="350">
-</p
+
 # UbiGO - Sistema de ubicación para personas con discapacidad
 
 UbiGO es una aplicación de escritorio desarrollada en Java que permite calcular y visualizar rutas óptimas dentro de un campus universitario. El sistema destaca por su enfoque inclusivo, utilizando la Teoría de Grafos y el algoritmo de Dijkstra para trazar caminos que respetan las restricciones físicas (escaleras, rampas, estado del suelo) según el perfil de movilidad o discapacidad del usuario.
